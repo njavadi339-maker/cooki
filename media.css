@@ -1,0 +1,58 @@
+.head img{
+    
+    display: none;
+    
+}
+.imgc{
+   
+   display: flex;
+    justify-content: center;
+    width: 1200px;
+    height: 450px;
+    margin-right: 30px;
+    margin-left: auto;
+    border-radius: 50px;
+    filter: drop-shadow(2px 2px 8px rgba(62, 36, 2, 0.689));
+    margin-bottom: 50px;
+}
+
+nav ol{
+   margin-right: 200px;
+   margin-left: 200px;
+   margin-bottom: 30px;
+   justify-content: space-evenly;
+
+   
+}
+nav{
+    top: 0px;
+    z-index: 1;
+}
+
+.all-cookys{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+}
+
+#verygoods{
+    display: none;
+
+}
+.all-verygood{
+    display: none;
+}
+.hid{
+    display: none;
+}
+    
+
+#team{
+    text-align: center;
+    margin-top: 50px;
+}
+summary{
+    display: inline-block;
+    width: 400px;
+    text-align: center;
+    margin-right: 430px;
+}
