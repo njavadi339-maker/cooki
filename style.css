@@ -35,6 +35,7 @@ nav{
     top: 20px;
     z-index: 100;
     width: 120%;
+    maw-width: 1250px;
 }
 nav ol {
     display: flex;
@@ -51,7 +52,7 @@ nav a{
     text-decoration: none;
     background-color: var(--text);
     color: var(--littext);
-
+    text-shadow: 1px 1px 5px rgba(222, 184, 135, 0.735);
 }
 nav li{
     list-style-type: none;
