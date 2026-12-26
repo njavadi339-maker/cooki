@@ -51,7 +51,7 @@ nav ol {
 nav a{
     text-decoration: none;
     background-color: var(--text);
-    color: rgb(228, 214, 190);
+    color: rgb(219, 200, 165);
     text-shadow: 1px 1px 5px rgba(222, 184, 135, 0.735);
 }
 nav li{
