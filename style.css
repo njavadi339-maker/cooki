@@ -4,7 +4,7 @@ margin: 0px;
 font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 background: #d8b376fd;
 --text : rgb(59, 36, 5);
---littext: rgb(248, 239, 222)
+--littext: rgb(248, 239, 222);
 box-sizing: border-box;
 }
 .head img{
@@ -60,7 +60,8 @@ nav li{
     padding: 9px;
 }
 nav a:hover {
-    text-shadow: 2px 2px 5px rgba(205, 124, 19, 0.97);
+    ext-shadow: 1px 1px 5px rgba(241, 219, 191, 0.735);
+
     font-weight: bolder;
 }
 .all-cookys{
