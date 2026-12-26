@@ -171,6 +171,8 @@ footer h4{
     color: var(--text);
     line-height: 28px;
     font-weight: 200;
+    width: 112%;
+    max-width: 1230px;
 }
 footer span{
     font-weight: bold;
