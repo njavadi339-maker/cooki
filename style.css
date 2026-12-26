@@ -36,7 +36,7 @@ nav{
     top: 20px;
     z-index: 100;
     width: 120%;
-    maw-width: 900px;
+    max-width: 1250px;
 }
 nav ol {
     display: flex;
