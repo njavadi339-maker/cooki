@@ -16,7 +16,8 @@ box-sizing: border-box;
 .head h1{
     text-align: right;
     margin: 18px;
-    margin-top: 40px;
+    margin-top: 60px;
+    margin-bottom: 60px;
     color: var(--text);
     font-size: 55px;
     font-weight: bolder;
