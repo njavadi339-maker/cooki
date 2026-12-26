@@ -116,7 +116,7 @@ nav a:hover {
     filter: drop-shadow(2px 2px 5px rgba(94, 56, 6, 0.646));
 }
 .cooky:hover{
- box-shadow: 2px 5px 15px rgb(62, 37, 4);
+ box-shadow: 2px 2px 18px rgb(66, 38, 2);
  text-shadow: 1px 1px 5px rgba(58, 36, 6, 0.721);
  transition-duration: 1s;
  
